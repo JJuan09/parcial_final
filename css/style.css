@@ -176,7 +176,7 @@ header {
   --news-link-size: 17px;
 
   
-  --ft-max-width: 1200px;
+  --ft-max-width: 900px;
   --ft-title-size: 16px;
   --ft-link-size: 16px;
   --ft-icon-size: 34px;
@@ -206,7 +206,7 @@ header > img[src="assets/banner.png"] {
   position: absolute;
   top: 0px;
   left: 0;
-  width: 1521px;
+  width: 1600px;
   height: 538.3px;
   z-index: -1;
   margin-top: 20px;
