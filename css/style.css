@@ -76,6 +76,8 @@ body {
 header {
   margin: 0;
   padding: 0 40px;
+  position: relative;
+  z-index: 1;
 }
 :root {
   /* ===== Variables editables ===== */
@@ -202,14 +204,18 @@ header {
 }
 
 /* Imagen banner al fondo debajo del header */
-header > img[src="assets/banner.png"] {
+main::before {
+  content: "";
   position: absolute;
-  top: 0px;
+  top: 0;
   left: 0;
-  width: 1600px;
-  height: 538.3px;
-  z-index: -1;
-  margin-top: 20px;
+  z-index: -1; /* Ahora queda detrás del contenido de main, pero encima de su fondo */
+  width: 100%;
+  height: 590px;
+  background-image: url("../assets/banner.png"); /* Verifica que esta ruta sea correcta desde tu archivo .css */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 /* LOGO */
 
@@ -612,7 +618,7 @@ img[src="assets/lupaIcon.png"] {
   box-sizing: border-box;
   width: 956px;
   margin-left: 290px;
-  margin-top: 106px;
+  margin-top: 200px;
 }
 
 .info_box__icon {
@@ -1335,16 +1341,7 @@ main {
   isolation: isolate;
 }
 
-main::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: -1;
-  width: 100%;
-  height: 590px;
-  background: url("../assets/banner.png") center 18% / cover no-repeat;
-}
+
 
 header {
   z-index: 20;
@@ -1508,6 +1505,7 @@ img[src="assets/usuarioIcon2.png"] {
   height: auto;
   min-height: 90px;
   margin: 0 auto;
+  margin-top: 200px;
 }
 
 .gradient_bar2,
